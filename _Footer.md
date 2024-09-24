@@ -1,0 +1,1 @@
+Nics tovább, ne keressed!
