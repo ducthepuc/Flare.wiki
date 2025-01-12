@@ -3,6 +3,8 @@
 ### For newcomers:
 [Installation Guide Windows](https://github.com/ducthepuc/repo/wiki/Getting-Started-‐-Windows)
 
+[Installation Guide Linux](https://github.com/ducthepuc/Flare/wiki/Installation-Guide-for-Linux)
+
 [Creating Community Courses](https://github.com/ducthepuc/Flare/wiki/Community-Courses)
 
 ### More info
