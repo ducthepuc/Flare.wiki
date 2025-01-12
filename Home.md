@@ -8,3 +8,5 @@
 
 [Contribution Guide](https://github.com/ducthepuc/Flare/wiki/Contribution-Guidelines)
 
+[FAQs](https://github.com/ducthepuc/Flare/wiki/FAQs)
+
