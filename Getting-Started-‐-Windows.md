@@ -14,18 +14,23 @@ Follow these steps to deploy Flare on your local machine:
 Download the Project: [Release Page](https://github.com/ducthepuc/Flare/releases)
 
 ### Frontend Setup:
-
-`npm install -D vite`
-
-`npm install`
+```bash
+npm install -D vite
+```
+```bash
+npm install
+```
 
 ### Python Setup:
-
-`python -m venv venv`
-
-`.\venv\Scripts\activate`
-
-`pip install -r requirements.txt`
+```bash
+python -m venv venv
+```
+```bash
+.\venv\Scripts\activate
+```
+```bash
+pip install -r requirements.txt
+```
 
 ### Database Setup:
 
