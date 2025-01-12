@@ -79,20 +79,21 @@ Authorization: Bearer <token>
   "id": 1
 }
 ```
-Get User Profile
 
-Endpoint: /api/me
+3. Get User Profile
 
-Method: GET
+**Endpoint:** `/api/me`
 
-Description: Retrieves detailed information about the logged-in user.
+**Method:** GET
 
-Headers:
+**Description:** Retrieves detailed information about the logged-in user.
 
+**Headers:**
+```python
 Authorization: Bearer <token>
-
-Response:
-
+```
+**Response:**
+```python
 {
   "username": "JohnDoe",
   "bio": "Hello World!",
@@ -100,24 +101,26 @@ Response:
   "profilePicture": "http://localhost:5000/cdn/pfp/1",
   "id": 1
 }
+```
 
-Update Profile
+4. Update Profile
 
-Endpoint: /api/v1/configure
+**Endpoint:** `/api/v1/configure`
 
-Method: PUT
+**Method:** PUT
 
-Description: Updates user details such as username or bio.
+**Description:** Updates user details such as username or bio.
 
-Request Body:
-
+**Request Body:**
+```python
 {
   "username": "NewName",
   "bio": "Updated bio"
 }
-
-Response:
-
+```
+**Response:**
+```python
 {
   "response": true
 }
+```
