@@ -178,4 +178,4 @@ Flare's backend provides multiple endpoints to interact with user accounts, prof
      }
      ```
 
-[Back to Home](https://github.com/user/repo)
+[Back to Home](https://github.com/ducthepuc/Flare/wiki/Home)
