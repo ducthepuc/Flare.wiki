@@ -5,4 +5,5 @@
 
 ### More info
 [Updates made to Flare](https://github.com/ducthepuc/Flare/wiki/Current-features-‐-'25-01-11)
+[Contribution Guide](https://github.com/ducthepuc/Flare/wiki/Contribution-Guidelines)
 
