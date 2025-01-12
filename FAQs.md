@@ -14,3 +14,5 @@
 4. Port already in use:
 
 * Check for applications using ports 3000 or 5000.
+
+[Back to Home](https://github.com/ducthepuc/Flare/wiki/Home)
