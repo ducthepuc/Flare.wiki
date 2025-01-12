@@ -12,3 +12,5 @@
 
 [FAQs](https://github.com/ducthepuc/Flare/wiki/FAQs)
 
+[Credits & Acknowledgments](https://github.com/ducthepuc/Flare/wiki/Credits-&-Acknowledgments)
+
