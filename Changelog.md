@@ -42,3 +42,5 @@
 * The top 8 most used tags become categories on the homepage
 
 ## **RIGHT NOW TAG DISPLAY ON CARDS AND TAG COUNT ON CATEGORIES ARE BROKEN**
+
+[Back to Home](https://github.com/ducthepuc/Flare/wiki/Home)
