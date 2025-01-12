@@ -4,123 +4,178 @@ Flare's backend provides multiple endpoints to interact with user accounts, prof
 
 ## Authentication Endpoints
 
-1. User Login
+1. **User Login**
 
-**Endpoint:** `/api/uauth:def`
+   - **Endpoint:** `/api/uauth:def`
 
-**Method:** POST
+   - **Method:** POST
 
-**Description:** Authenticates a user using their email and password.
+   - **Description:** Authenticates a user using their email and password.
 
-**Request Body:**
-```python
-{
-  "email": "user@example.com",
-  "password": "yourpassword"
-}
-```
+   - **Request Body:**
+     ```json
+     {
+       "email": "user@example.com",
+       "password": "yourpassword"
+     }
+     ```
 
-**Response:**
-```python
-{
-  "result": true,
-  "reason": "Cuz you put everything in correctly!",
-  "data": {
-    "username": "JohnDoe",
-    "token": "abc123",
-    "id": 1
-  }
-}
-```
+   - **Response:**
+     ```json
+     {
+       "result": true,
+       "reason": "Cuz you put everything in correctly!",
+       "data": {
+       "username": "JohnDoe",
+       "token": "abc123",
+       "id": 1
+       }
+     }
+     ```
 
-2. User Registration
+2. **User Registration**
 
-**Endpoint:** `/api/user_make:def`
+   - **Endpoint:** `/api/user_make:def`
 
-**Method:** POST
+   - **Method:** POST
 
-**Description:** Registers a new user.
+   - **Description:** Registers a new user.
 
-**Request Body:**
-```python
-{
-  "name": "JohnDoe",
-  "email": "user@example.com",
-  "password": "yourpassword",
-  "confirm_password": "yourpassword"
-}
-```
-Response:
-```python
-{
-  "result": true,
-  "reason": "All info is right!"
-}
-```
+   - **Request Body:**
+     ```json
+     {
+      "name": "JohnDoe",
+      "email": "user@example.com",
+      "password": "yourpassword",
+      "confirm_password": "yourpassword"
+     }
+     ```
+    - **Response:**
+      ```json
+      {
+       "result": true,
+       "reason": "All info is right!"
+      }
+      ```
 
 ## User Profile Endpoints
 
-1. Get User by Token
+1. **Get User by Token**
 
-**Endpoint:** `/api/get_user_by_token`
+   - **Endpoint:** `/api/get_user_by_token`
 
-**Method:** GET
+   - **Method:** GET
 
-**Description:** Retrieves a user profile using their authorization token.
+   - **Description:** Retrieves a user profile using their authorization token.
 
-**Headers:**
-```python
-Authorization: Bearer <token>
-```
-**Response:**
-```python
-{
-  "username": "JohnDoe",
-  "id": 1
-}
-```
+   - **Headers:**
+     ```json
+     Authorization: Bearer <token>
+     ```
+   - **Response:**
+     ```json
+     {
+      "username": "JohnDoe",
+      "id": 1
+     }
+     ```
 
-3. Get User Profile
+3. **Get User Profile**
 
-**Endpoint:** `/api/me`
+   - **Endpoint:** `/api/me`
 
-**Method:** GET
+   - **Method:** GET
 
-**Description:** Retrieves detailed information about the logged-in user.
+   - **Description:** Retrieves detailed information about the logged-in user.
 
-**Headers:**
-```python
-Authorization: Bearer <token>
-```
-**Response:**
-```python
-{
-  "username": "JohnDoe",
-  "bio": "Hello World!",
-  "streak": 10,
-  "profilePicture": "http://localhost:5000/cdn/pfp/1",
-  "id": 1
-}
-```
+   - **Headers:**
+     ```json
+     Authorization: Bearer <token>
+     ```
+   - **Response:**
+     ```json
+     {
+      "username": "JohnDoe",
+      "bio": "Hello World!",
+      "streak": 10,
+      "profilePicture": 
+      "http://localhost:5000/cdn/pfp/1",
+      "id": 1
+     }
+     ```
 
-4. Update Profile
+4. **Update Profile**
 
-**Endpoint:** `/api/v1/configure`
+   - **Endpoint:** `/api/v1/configure`
 
-**Method:** PUT
+   - **Method:** PUT
 
-**Description:** Updates user details such as username or bio.
+   - **Description:** Updates user details such as username or bio.
 
-**Request Body:**
-```python
-{
-  "username": "NewName",
-  "bio": "Updated bio"
-}
-```
-**Response:**
-```python
-{
-  "response": true
-}
-```
+   - **Request Body:**
+     ```json
+     {
+      "username": "NewName",
+      "bio": "Updated bio"
+     }
+     ```
+   - **Response:**
+     ```json
+     {
+      "response": true
+     }
+     ```
+
+## Course Management Endpoints
+
+1. **Get All Courses**
+   - **Endpoint**: `/api/courses`
+   - **Method**: GET
+   - **Description**: Fetches a list of all courses available in the system.
+   - **Response**:
+     ```json
+     [
+       {
+         "id": "course1",
+         "title": "Intro to Python",
+         "creator": "JohnDoe",
+         "tags": ["programming", "python"]
+       }
+     ]
+     ```
+
+2. **Get Specific Course**
+   - **Endpoint**: `/api/course/<course_id>`
+   - **Method**: GET
+   - **Description**: Retrieves details of a specific course using its ID.
+   - **Response**:
+     ```json
+     {
+       "id": "course1",
+       "title": "Intro to Python",
+       "creator": "JohnDoe",
+       "tags": ["programming", "python"]
+     }
+     ```
+
+3. **Update Course Progress**
+   - **Endpoint**: `/api/course_progress`
+   - **Method**: POST
+   - **Description**: Updates the progress of a user in a specific course.
+   - **Request Body**:
+     ```json
+     {
+       "user_id": 1,
+       "course_title": "Intro to Python",
+       "progress": 50,
+       "current_step": 5
+     }
+     ```
+   - **Response**:
+     ```json
+     {
+       "result": true
+     }
+     ```
+
+[Back to Home](https://github.com/user/repo)
