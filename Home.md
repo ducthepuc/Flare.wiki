@@ -11,6 +11,7 @@
 [Changelog](https://github.com/ducthepuc/Flare/wiki/Changelog)
 
 [Contribution Guide](https://github.com/ducthepuc/Flare/wiki/Contribution-Guidelines)
+(You also can access our API Documentation) 
 
 [FAQs](https://github.com/ducthepuc/Flare/wiki/FAQs)
 
