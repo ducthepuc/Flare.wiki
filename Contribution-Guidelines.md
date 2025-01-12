@@ -3,9 +3,9 @@
 ## Fork the repository.
 
 ### Create a new branch for your feature or bug fix:
-
-### `git checkout -b feature-name`
-
+```bash
+git checkout -b feature-name
+```
 **Make your changes and test thoroughly.**
 
 Submit a pull request with a clear description of your changes.
