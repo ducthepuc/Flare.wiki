@@ -41,3 +41,5 @@ Import _dbschema.sql_ from the project folder.
 ### Running the Project
 
 Run the frontend and backend using the provided scripts.
+
+[Back to Home](https://github.com/ducthepuc/Flare/wiki/Home)
