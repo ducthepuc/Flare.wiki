@@ -10,6 +10,8 @@
 
 Submit a pull request with a clear description of your changes.
 
+You can use our [API Documentation](https://github.com/ducthepuc/Flare/wiki/API-Documentation) as a resource that'll help you dive deeper into the project. 
+
 ### Coding Standards
 
 1. Use meaningful commit messages.
