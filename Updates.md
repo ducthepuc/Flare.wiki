@@ -1,4 +1,4 @@
-# Current features ‐ '25 01 11 -BASE
+# Current features ‐ '25 01 11 - V.1 Alpha
 
 ## Account System v1
 * register and login
