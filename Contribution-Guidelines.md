@@ -23,3 +23,5 @@ You can use our [API Documentation](https://github.com/ducthepuc/Flare/wiki/API-
 ## Reporting Issues
 
 Use the [Issues](https://github.com/ducthepuc/Flare/issues) page to report bugs or suggest features.
+
+[Back to Home](https://github.com/ducthepuc/Flare/wiki/Home)
