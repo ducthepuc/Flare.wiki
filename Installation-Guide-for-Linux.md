@@ -92,3 +92,5 @@ sudo systemctl start mariadb
 ```
 
 Start the frontend and backend as shown above.
+
+[Back to Home](https://github.com/ducthepuc/Flare/wiki/Home)
