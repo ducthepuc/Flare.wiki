@@ -1,7 +1,7 @@
 ## Welcome to the Flare wiki!
 
 ### For newcomers:
-[Installation Guide](https://github.com/ducthepuc/repo/wiki/Getting-Started-‐-Windows) to set up Flare on your **Windows** system.
+[Installation Guide Windows](https://github.com/ducthepuc/repo/wiki/Getting-Started-‐-Windows)
 
 [Creating Community Courses](https://github.com/ducthepuc/Flare/wiki/Community-Courses)
 
