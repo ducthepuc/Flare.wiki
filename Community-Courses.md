@@ -15,3 +15,4 @@
 * Use engaging examples.
 
 * Include visuals where possible.
+[Back to Home](https://github.com/ducthepuc/Flare/wiki/Home)
