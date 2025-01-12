@@ -31,7 +31,7 @@ Download the Project: [Release Page](https://github.com/ducthepuc/Flare/releases
 
 Start XAMPP and create a database named flare.
 
-Import _dbschema.sql_ from the project folder.
+Import _dbschema.sql_ from the project folder into a db titled `flare`.
 
 ### Running the Project
 
