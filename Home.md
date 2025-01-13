@@ -1,7 +1,7 @@
 ## Welcome to the Flare wiki!
 
 ### For newcomers:
-[Installation Guide Windows](https://github.com/ducthepuc/repo/wiki/Getting-Started-‐-Windows)
+[Installation Guide Windows](https://github.com/ducthepuc/Flare/wiki/Getting-Started-‐-Windows)
 
 [Installation Guide Linux](https://github.com/ducthepuc/Flare/wiki/Installation-Guide-for-Linux)
 
